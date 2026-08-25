@@ -1,0 +1,284 @@
+/* ============================================================
+   NovelPreview H5 — Design tokens
+   Change --primary-* / --secondary-color to retheme the app.
+   Change --recharge-* to retheme the Top up (recharge) template.
+   ============================================================ */
+
+:root {
+  /* Brand */
+  --primary-color: #ca279e;
+  --primary-600: #8d169a;
+  --secondary-color: #f77084;
+  --primary-gradient: linear-gradient(to right, #f77084, #8d169a);
+  --hot-color: #ff4266;
+
+  /* Text */
+  --text-main: #1b2433;
+  --text-secondary: #7c8794;
+  --tab-inactive: #94a3b8;
+  --tabbar-inactive: #5a5e66;
+
+  /* Surfaces */
+  --bg-main: #f8f9fb;
+  --bg-secondary: #ffffff;
+  --border-color: #f0f2f5;
+  --border-light: rgba(15, 23, 42, .06);
+  --surface-card: rgba(255, 255, 255, .86);
+  --tag-bg: #fdf2f4;
+
+  /* Elevation */
+  --shadow-xs: 0 4px 12px rgba(15, 23, 42, .06);
+  --shadow-soft: 0 10px 25px rgba(15, 23, 42, .08);
+
+  /* Radius */
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-round: 99px;
+
+  /* Typography / layout */
+  --font-main: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --content-bottom-padding: 72px;
+
+  /* ---- Recharge (Top up) template tokens ---- */
+  --recharge-vip-from: #1b1b2f;
+  --recharge-vip-to: #3a2b6b;
+  --recharge-vip-text: #ffffff;
+  --recharge-gold: #fbd38d;
+  --recharge-offer-from: #fde68a;
+  --recharge-offer-to: #fbbf24;
+  --recharge-badge-best-from: #f59e0b;
+  --recharge-badge-best-to: #ef4444;
+  --recharge-badge: #ca279e;
+  --recharge-coin-selected-bg: #fdf2f8;
+  --recharge-bonus: #e53935;
+  --recharge-coin-icon: #ffaa00;
+  --recharge-pay-from: #1b1b2f;
+  --recharge-pay-to: #3a2b6b;
+  --recharge-pay-text: #fbd38d;
+  --recharge-channel-active-border: #3a2b6b;
+}
+
+/* ---- Site theme presets (switch via html[data-site-theme]) ---- */
+html[data-site-theme="velvet"] {
+  --primary-color: #dc739e;
+  --primary-600: #b84d7f;
+  --secondary-color: #f2a0c0;
+  --primary-gradient: linear-gradient(to right, #f2a0c0, #b84d7f);
+  --hot-color: #e8447a;
+  --tag-bg: #fdf0f6;
+  --recharge-badge: #dc739e;
+  --recharge-coin-selected-bg: #fdf0f6;
+}
+
+html[data-site-theme="pulse"] {
+  --primary-color: #ee806a;
+  --primary-600: #d2543c;
+  --secondary-color: #f8ab86;
+  --primary-gradient: linear-gradient(to right, #f8ab86, #d2543c);
+  --hot-color: #f4502c;
+  --tag-bg: #fdf3ef;
+  --recharge-badge: #ee806a;
+  --recharge-coin-selected-bg: #fdf3ef;
+}
+
+html[data-site-theme="storyfolios"] {
+  --primary-color: #2563eb;
+  --primary-600: #1e40af;
+  --secondary-color: #60a5fa;
+  --primary-gradient: linear-gradient(to right, #60a5fa, #1e40af);
+  --hot-color: #ef4444;
+  --tag-bg: #eff4fe;
+  --recharge-badge: #2563eb;
+  --recharge-coin-selected-bg: #eff6ff;
+}
+
+/* ---- Recharge template presets (switch via html[data-recharge-theme]) ---- */
+html[data-recharge-theme="blue"] {
+  --recharge-vip-from: #0c2044;
+  --recharge-vip-to: #1d4ed8;
+  --recharge-vip-text: #ffffff;
+  --recharge-gold: #93c5fd;
+  --recharge-offer-from: #bfdbfe;
+  --recharge-offer-to: #60a5fa;
+  --recharge-badge-best-from: #0ea5e9;
+  --recharge-badge-best-to: #6366f1;
+  --recharge-coin-selected-bg: #eff6ff;
+  --recharge-bonus: #1d4ed8;
+  --recharge-coin-icon: #f59e0b;
+  --recharge-pay-from: #0c2044;
+  --recharge-pay-to: #1d4ed8;
+  --recharge-pay-text: #bfdbfe;
+  --recharge-channel-active-border: #1d4ed8;
+}
+
+html[data-recharge-theme="rose"] {
+  --recharge-vip-from: #4c0519;
+  --recharge-vip-to: #be123c;
+  --recharge-vip-text: #ffffff;
+  --recharge-gold: #fecdd3;
+  --recharge-offer-from: #fecdd3;
+  --recharge-offer-to: #fb7185;
+  --recharge-badge-best-from: #f43f5e;
+  --recharge-badge-best-to: #d946ef;
+  --recharge-coin-selected-bg: #fff1f2;
+  --recharge-bonus: #e11d48;
+  --recharge-coin-icon: #f59e0b;
+  --recharge-pay-from: #4c0519;
+  --recharge-pay-to: #be123c;
+  --recharge-pay-text: #fecdd3;
+  --recharge-channel-active-border: #be123c;
+}
+
+/* ============================================================
+   Base / reset
+   ============================================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  width: 100%;
+  background: #eceef2;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--text-main);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--bg-main);
+  overflow-x: hidden;
+}
+
+/* Decorative blurred blobs behind pages */
+#app::before,
+#app::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  border-radius: 50%;
+  filter: blur(70px);
+  pointer-events: none;
+}
+
+#app::before {
+  width: 260px;
+  height: 260px;
+  top: -80px;
+  right: -90px;
+  background: color-mix(in srgb, var(--secondary-color) 26%, transparent);
+}
+
+#app::after {
+  width: 300px;
+  height: 300px;
+  top: 340px;
+  left: -130px;
+  background: color-mix(in srgb, var(--primary-600) 14%, transparent);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+input,
+textarea {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  background: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.page {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+.page--tab {
+  padding-bottom: var(--content-bottom-padding);
+}
+
+/* Generic press feedback */
+.pressable {
+  transition: transform .12s ease, opacity .12s ease;
+}
+
+.pressable:active {
+  transform: scale(.97);
+  opacity: .85;
+}
+
+/* Line clamps */
+.clamp-1,
+.clamp-2,
+.clamp-3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.clamp-1 { -webkit-line-clamp: 1; }
+.clamp-2 { -webkit-line-clamp: 2; }
+.clamp-3 { -webkit-line-clamp: 3; }
+
+/* Simple fade for route transitions */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity .18s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* Sheet slide-up */
+.sheet-enter-active,
+.sheet-leave-active {
+  transition: transform .24s ease, opacity .24s ease;
+}
+
+.sheet-enter-from,
+.sheet-leave-to {
+  transform: translateY(100%);
+}
