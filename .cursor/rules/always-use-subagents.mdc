@@ -10,9 +10,9 @@ alwaysApply: true
 
 1. 收到用户请求后，立刻用 `Task` 工具启动子代理，把实际工作交给子代理。
 2. 每一次 `Task` 调用都必须显式设置：
-   - `model`: `claude-opus-5-thinking-high-fast`
-3. 禁止使用 `inherit` 或其他任何模型。即使默认值是 inherit，也必须改成 `claude-opus-5-thinking-high-fast`。
-4. 可并行时同时启动多个子代理；每个子代理同样必须用 `claude-opus-5-thinking-high-fast`。
+   - `model`: `claude-fable-5-thinking-max-fast`
+3. 禁止使用 `inherit` 或其他任何模型。即使默认值是 inherit，也必须改成 `claude-fable-5-thinking-max-fast`。
+4. 可并行时同时启动多个子代理；每个子代理同样必须用 `claude-fable-5-thinking-max-fast`。
 5. 父代理只负责：拆任务、写子代理 prompt、汇总结果、回复用户。
 
 ## 禁止做
@@ -26,12 +26,12 @@ alwaysApply: true
 ```
 Task:
   subagent_type: 按任务选（explore / generalPurpose / computerUse 等）
-  model: claude-opus-5-thinking-high-fast
+  model: claude-fable-5-thinking-max-fast
   description: 简短任务名
   prompt: 完整、可独立执行的任务说明
 ```
 
-`model` 字段必须原样写成：`claude-opus-5-thinking-high-fast`
+`model` 字段必须原样写成：`claude-fable-5-thinking-max-fast`
 
 ## 唯一例外
 
